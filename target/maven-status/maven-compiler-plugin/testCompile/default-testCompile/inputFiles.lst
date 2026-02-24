@@ -1,0 +1,8 @@
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/application/usecase/CreateOrderServiceTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/domain/MoneyTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/domain/OrderTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/domain/ProductTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/infrastructure/notification/CompositeNotificationServiceTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/infrastructure/payment/CompositePaymentProcessorTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/infrastructure/pricing/BlackFridayDiscountPolicyTest.java
+/Users/caotrang/Documents/Java03/demo-mini/assignment01/src/test/java/com/assignment01/ecommerce/infrastructure/pricing/CategoryDiscountPolicyTest.java
